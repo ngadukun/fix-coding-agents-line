@@ -1,0 +1,1 @@
+Before claiming done, run the project's tests and build and report the exact outcome — pass, fail, or error — never assert success you have not just observed.
